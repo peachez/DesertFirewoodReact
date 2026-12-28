@@ -70,8 +70,8 @@ export default function ContactForm({ items, interest, setInterest }) {
         </button>
         <p className="wide result" role="status">
           {state === 'captcha' && 'Please complete the spam check, then send again.'}
-          {state === 'sent' && 'Thanks, your request was sent.'}
-          {state === 'error' && (SCRIPT_URL ? 'That didn’t send. Please try again.' : 'Preview mode: the Google Sheet isn’t connected yet.')}
+          {state === 'sent' && 'Thanks, your request was sent. Someone will be in touch with you shortly.'}
+          {state === 'error' && (SCRIPT_URL ? 'That didn’t send. Please try again.' : 'Preview mode: Setup isn’t connected yet.')}
         </p>
       </form>
     </section>
