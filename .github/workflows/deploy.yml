@@ -29,6 +29,9 @@ jobs:
         run: npm ci
       - name: Build
         run: npm run build
+        env:
+          VITE_SCRIPT_URL: ${{ vars.VITE_SCRIPT_URL }}
+          VITE_TURNSTILE_SITE_KEY: ${{ vars.VITE_TURNSTILE_SITE_KEY }}
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
